@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SitemapMetaScanner/SitemapMetaScanner.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SitemapMetaScanner.Tests/SitemapMetaScanner.Tests.csproj" />
+  </Folder>
+</Solution>
